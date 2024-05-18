@@ -1,6 +1,6 @@
 If you are interested in jewelry and looking for the best options in an affordable range, then you can go with lab-grown gemstones. These are lab-grown, and everyone can also afford them. The lab-grown gems look more pretty than the natural ones. There is much more you need to know, and you need to explore the lab-grown gemstone. Through this article, you will. So, to learn more about it, continue reading the articles.
 
-
+![](https://www.cubiczirconiagem.com/images/slide/cz_lab_created_diamond_gem.jpg)
 
 
 What is a lab-grown gemstone?
